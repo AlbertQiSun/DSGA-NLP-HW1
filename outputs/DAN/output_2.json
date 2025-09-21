@@ -1,0 +1,6 @@
+{
+  "dev_acc": 0.7878440366972477,
+  "dev_f1": 0.7982551799345692,
+  "execution_time": 23.830238103866577,
+  "output": "Accuracy: 687 / 872 = 0.787844;\nPrecision (fraction of predicted positives that are correct): 366 / 473 = 0.773784;\nRecall (fraction of true positives predicted correctly): 366 / 444 = 0.824324;\nF1 (harmonic mean of precision and recall): 0.798255;\n"
+}

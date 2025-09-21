@@ -1,0 +1,434 @@
+[
+  {
+    "dev_acc": 0.7889908256880734,
+    "dev_f1": 0.7955555555555555,
+    "execution_time": 12.58487582206726,
+    "output": "Accuracy: 688 / 872 = 0.788991;\nPrecision (fraction of predicted positives that are correct): 358 / 456 = 0.785088;\nRecall (fraction of true positives predicted correctly): 358 / 444 = 0.806306;\nF1 (harmonic mean of precision and recall): 0.795556;\n",
+    "lr": 0.001,
+    "num_epochs": 5,
+    "hidden_size": 50
+  },
+  {
+    "dev_acc": 0.7763761467889908,
+    "dev_f1": 0.7896440129449838,
+    "execution_time": 13.583226919174194,
+    "output": "Accuracy: 677 / 872 = 0.776376;\nPrecision (fraction of predicted positives that are correct): 366 / 483 = 0.757764;\nRecall (fraction of true positives predicted correctly): 366 / 444 = 0.824324;\nF1 (harmonic mean of precision and recall): 0.789644;\n",
+    "lr": 0.001,
+    "num_epochs": 5,
+    "hidden_size": 100
+  },
+  {
+    "dev_acc": 0.7821100917431193,
+    "dev_f1": 0.7939262472885033,
+    "execution_time": 28.382550954818726,
+    "output": "Accuracy: 682 / 872 = 0.782110;\nPrecision (fraction of predicted positives that are correct): 366 / 478 = 0.765690;\nRecall (fraction of true positives predicted correctly): 366 / 444 = 0.824324;\nF1 (harmonic mean of precision and recall): 0.793926;\n",
+    "lr": 0.001,
+    "num_epochs": 5,
+    "hidden_size": 200
+  },
+  {
+    "dev_acc": 0.7855504587155964,
+    "dev_f1": 0.7924528301886792,
+    "execution_time": 23.27811598777771,
+    "output": "Accuracy: 685 / 872 = 0.785550;\nPrecision (fraction of predicted positives that are correct): 357 / 457 = 0.781182;\nRecall (fraction of true positives predicted correctly): 357 / 444 = 0.804054;\nF1 (harmonic mean of precision and recall): 0.792453;\n",
+    "lr": 0.001,
+    "num_epochs": 10,
+    "hidden_size": 50
+  },
+  {
+    "dev_acc": 0.7752293577981652,
+    "dev_f1": 0.78125,
+    "execution_time": 26.285235166549683,
+    "output": "Accuracy: 676 / 872 = 0.775229;\nPrecision (fraction of predicted positives that are correct): 350 / 452 = 0.774336;\nRecall (fraction of true positives predicted correctly): 350 / 444 = 0.788288;\nF1 (harmonic mean of precision and recall): 0.781250;\n",
+    "lr": 0.001,
+    "num_epochs": 10,
+    "hidden_size": 100
+  },
+  {
+    "dev_acc": 0.783256880733945,
+    "dev_f1": 0.7999999999999999,
+    "execution_time": 57.282572746276855,
+    "output": "Accuracy: 683 / 872 = 0.783257;\nPrecision (fraction of predicted positives that are correct): 378 / 501 = 0.754491;\nRecall (fraction of true positives predicted correctly): 378 / 444 = 0.851351;\nF1 (harmonic mean of precision and recall): 0.800000;\n",
+    "lr": 0.001,
+    "num_epochs": 10,
+    "hidden_size": 200
+  },
+  {
+    "dev_acc": 0.7844036697247706,
+    "dev_f1": 0.7943107221006565,
+    "execution_time": 47.808964252471924,
+    "output": "Accuracy: 684 / 872 = 0.784404;\nPrecision (fraction of predicted positives that are correct): 363 / 470 = 0.772340;\nRecall (fraction of true positives predicted correctly): 363 / 444 = 0.817568;\nF1 (harmonic mean of precision and recall): 0.794311;\n",
+    "lr": 0.001,
+    "num_epochs": 20,
+    "hidden_size": 50
+  },
+  {
+    "dev_acc": 0.7672018348623854,
+    "dev_f1": 0.7603305785123966,
+    "execution_time": 49.752941846847534,
+    "output": "Accuracy: 669 / 872 = 0.767202;\nPrecision (fraction of predicted positives that are correct): 322 / 403 = 0.799007;\nRecall (fraction of true positives predicted correctly): 322 / 444 = 0.725225;\nF1 (harmonic mean of precision and recall): 0.760331;\n",
+    "lr": 0.001,
+    "num_epochs": 20,
+    "hidden_size": 100
+  },
+  {
+    "dev_acc": 0.7637614678899083,
+    "dev_f1": 0.7813163481953291,
+    "execution_time": 108.26022386550903,
+    "output": "Accuracy: 666 / 872 = 0.763761;\nPrecision (fraction of predicted positives that are correct): 368 / 498 = 0.738956;\nRecall (fraction of true positives predicted correctly): 368 / 444 = 0.828829;\nF1 (harmonic mean of precision and recall): 0.781316;\n",
+    "lr": 0.001,
+    "num_epochs": 20,
+    "hidden_size": 200
+  },
+  {
+    "dev_acc": 0.7614678899082569,
+    "dev_f1": 0.7636363636363637,
+    "execution_time": 66.96512079238892,
+    "output": "Accuracy: 664 / 872 = 0.761468;\nPrecision (fraction of predicted positives that are correct): 336 / 436 = 0.770642;\nRecall (fraction of true positives predicted correctly): 336 / 444 = 0.756757;\nF1 (harmonic mean of precision and recall): 0.763636;\n",
+    "lr": 0.001,
+    "num_epochs": 30,
+    "hidden_size": 50
+  },
+  {
+    "dev_acc": 0.7912844036697247,
+    "dev_f1": 0.8047210300429184,
+    "execution_time": 73.62679290771484,
+    "output": "Accuracy: 690 / 872 = 0.791284;\nPrecision (fraction of predicted positives that are correct): 375 / 488 = 0.768443;\nRecall (fraction of true positives predicted correctly): 375 / 444 = 0.844595;\nF1 (harmonic mean of precision and recall): 0.804721;\n",
+    "lr": 0.001,
+    "num_epochs": 30,
+    "hidden_size": 100
+  },
+  {
+    "dev_acc": 0.783256880733945,
+    "dev_f1": 0.8004223864836325,
+    "execution_time": 165.9173698425293,
+    "output": "Accuracy: 683 / 872 = 0.783257;\nPrecision (fraction of predicted positives that are correct): 379 / 503 = 0.753479;\nRecall (fraction of true positives predicted correctly): 379 / 444 = 0.853604;\nF1 (harmonic mean of precision and recall): 0.800422;\n",
+    "lr": 0.001,
+    "num_epochs": 30,
+    "hidden_size": 200
+  },
+  {
+    "dev_acc": 0.7717889908256881,
+    "dev_f1": 0.7843986998916576,
+    "execution_time": 12.062949895858765,
+    "output": "Accuracy: 673 / 872 = 0.771789;\nPrecision (fraction of predicted positives that are correct): 362 / 479 = 0.755741;\nRecall (fraction of true positives predicted correctly): 362 / 444 = 0.815315;\nF1 (harmonic mean of precision and recall): 0.784399;\n",
+    "lr": 0.005,
+    "num_epochs": 5,
+    "hidden_size": 50
+  },
+  {
+    "dev_acc": 0.7672018348623854,
+    "dev_f1": 0.7380645161290322,
+    "execution_time": 13.30649185180664,
+    "output": "Accuracy: 669 / 872 = 0.767202;\nPrecision (fraction of predicted positives that are correct): 286 / 331 = 0.864048;\nRecall (fraction of true positives predicted correctly): 286 / 444 = 0.644144;\nF1 (harmonic mean of precision and recall): 0.738065;\n",
+    "lr": 0.005,
+    "num_epochs": 5,
+    "hidden_size": 100
+  },
+  {
+    "dev_acc": 0.7763761467889908,
+    "dev_f1": 0.7826086956521738,
+    "execution_time": 28.41235613822937,
+    "output": "Accuracy: 677 / 872 = 0.776376;\nPrecision (fraction of predicted positives that are correct): 351 / 453 = 0.774834;\nRecall (fraction of true positives predicted correctly): 351 / 444 = 0.790541;\nF1 (harmonic mean of precision and recall): 0.782609;\n",
+    "lr": 0.005,
+    "num_epochs": 5,
+    "hidden_size": 200
+  },
+  {
+    "dev_acc": 0.7809633027522935,
+    "dev_f1": 0.7921653971708378,
+    "execution_time": 23.339879989624023,
+    "output": "Accuracy: 681 / 872 = 0.780963;\nPrecision (fraction of predicted positives that are correct): 364 / 475 = 0.766316;\nRecall (fraction of true positives predicted correctly): 364 / 444 = 0.819820;\nF1 (harmonic mean of precision and recall): 0.792165;\n",
+    "lr": 0.005,
+    "num_epochs": 10,
+    "hidden_size": 50
+  },
+  {
+    "dev_acc": 0.786697247706422,
+    "dev_f1": 0.7933333333333334,
+    "execution_time": 26.02725100517273,
+    "output": "Accuracy: 686 / 872 = 0.786697;\nPrecision (fraction of predicted positives that are correct): 357 / 456 = 0.782895;\nRecall (fraction of true positives predicted correctly): 357 / 444 = 0.804054;\nF1 (harmonic mean of precision and recall): 0.793333;\n",
+    "lr": 0.005,
+    "num_epochs": 10,
+    "hidden_size": 100
+  },
+  {
+    "dev_acc": 0.7694954128440367,
+    "dev_f1": 0.7859424920127795,
+    "execution_time": 56.25190305709839,
+    "output": "Accuracy: 671 / 872 = 0.769495;\nPrecision (fraction of predicted positives that are correct): 369 / 495 = 0.745455;\nRecall (fraction of true positives predicted correctly): 369 / 444 = 0.831081;\nF1 (harmonic mean of precision and recall): 0.785942;\n",
+    "lr": 0.005,
+    "num_epochs": 10,
+    "hidden_size": 200
+  },
+  {
+    "dev_acc": 0.7694954128440367,
+    "dev_f1": 0.7643610785463072,
+    "execution_time": 44.73114800453186,
+    "output": "Accuracy: 671 / 872 = 0.769495;\nPrecision (fraction of predicted positives that are correct): 326 / 409 = 0.797066;\nRecall (fraction of true positives predicted correctly): 326 / 444 = 0.734234;\nF1 (harmonic mean of precision and recall): 0.764361;\n",
+    "lr": 0.005,
+    "num_epochs": 20,
+    "hidden_size": 50
+  },
+  {
+    "dev_acc": 0.7568807339449541,
+    "dev_f1": 0.7884231536926146,
+    "execution_time": 48.6124370098114,
+    "output": "Accuracy: 660 / 872 = 0.756881;\nPrecision (fraction of predicted positives that are correct): 395 / 558 = 0.707885;\nRecall (fraction of true positives predicted correctly): 395 / 444 = 0.889640;\nF1 (harmonic mean of precision and recall): 0.788423;\n",
+    "lr": 0.005,
+    "num_epochs": 20,
+    "hidden_size": 100
+  },
+  {
+    "dev_acc": 0.7488532110091743,
+    "dev_f1": 0.7763023493360572,
+    "execution_time": 111.75580716133118,
+    "output": "Accuracy: 653 / 872 = 0.748853;\nPrecision (fraction of predicted positives that are correct): 380 / 535 = 0.710280;\nRecall (fraction of true positives predicted correctly): 380 / 444 = 0.855856;\nF1 (harmonic mean of precision and recall): 0.776302;\n",
+    "lr": 0.005,
+    "num_epochs": 20,
+    "hidden_size": 200
+  },
+  {
+    "dev_acc": 0.7809633027522935,
+    "dev_f1": 0.7865921787709497,
+    "execution_time": 65.87598204612732,
+    "output": "Accuracy: 681 / 872 = 0.780963;\nPrecision (fraction of predicted positives that are correct): 352 / 451 = 0.780488;\nRecall (fraction of true positives predicted correctly): 352 / 444 = 0.792793;\nF1 (harmonic mean of precision and recall): 0.786592;\n",
+    "lr": 0.005,
+    "num_epochs": 30,
+    "hidden_size": 50
+  },
+  {
+    "dev_acc": 0.7694954128440367,
+    "dev_f1": 0.784565916398714,
+    "execution_time": 76.05506491661072,
+    "output": "Accuracy: 671 / 872 = 0.769495;\nPrecision (fraction of predicted positives that are correct): 366 / 489 = 0.748466;\nRecall (fraction of true positives predicted correctly): 366 / 444 = 0.824324;\nF1 (harmonic mean of precision and recall): 0.784566;\n",
+    "lr": 0.005,
+    "num_epochs": 30,
+    "hidden_size": 100
+  },
+  {
+    "dev_acc": 0.7717889908256881,
+    "dev_f1": 0.7857911733046287,
+    "execution_time": 163.83582091331482,
+    "output": "Accuracy: 673 / 872 = 0.771789;\nPrecision (fraction of predicted positives that are correct): 365 / 485 = 0.752577;\nRecall (fraction of true positives predicted correctly): 365 / 444 = 0.822072;\nF1 (harmonic mean of precision and recall): 0.785791;\n",
+    "lr": 0.005,
+    "num_epochs": 30,
+    "hidden_size": 200
+  },
+  {
+    "dev_acc": 0.7798165137614679,
+    "dev_f1": 0.7948717948717948,
+    "execution_time": 11.205385208129883,
+    "output": "Accuracy: 680 / 872 = 0.779817;\nPrecision (fraction of predicted positives that are correct): 372 / 492 = 0.756098;\nRecall (fraction of true positives predicted correctly): 372 / 444 = 0.837838;\nF1 (harmonic mean of precision and recall): 0.794872;\n",
+    "lr": 0.01,
+    "num_epochs": 5,
+    "hidden_size": 50
+  },
+  {
+    "dev_acc": 0.7775229357798165,
+    "dev_f1": 0.7863436123348019,
+    "execution_time": 12.42394495010376,
+    "output": "Accuracy: 678 / 872 = 0.777523;\nPrecision (fraction of predicted positives that are correct): 357 / 464 = 0.769397;\nRecall (fraction of true positives predicted correctly): 357 / 444 = 0.804054;\nF1 (harmonic mean of precision and recall): 0.786344;\n",
+    "lr": 0.01,
+    "num_epochs": 5,
+    "hidden_size": 100
+  },
+  {
+    "dev_acc": 0.7763761467889908,
+    "dev_f1": 0.7771428571428571,
+    "execution_time": 27.671228885650635,
+    "output": "Accuracy: 677 / 872 = 0.776376;\nPrecision (fraction of predicted positives that are correct): 340 / 431 = 0.788863;\nRecall (fraction of true positives predicted correctly): 340 / 444 = 0.765766;\nF1 (harmonic mean of precision and recall): 0.777143;\n",
+    "lr": 0.01,
+    "num_epochs": 5,
+    "hidden_size": 200
+  },
+  {
+    "dev_acc": 0.7775229357798165,
+    "dev_f1": 0.7662650602409639,
+    "execution_time": 21.966169118881226,
+    "output": "Accuracy: 678 / 872 = 0.777523;\nPrecision (fraction of predicted positives that are correct): 318 / 386 = 0.823834;\nRecall (fraction of true positives predicted correctly): 318 / 444 = 0.716216;\nF1 (harmonic mean of precision and recall): 0.766265;\n",
+    "lr": 0.01,
+    "num_epochs": 10,
+    "hidden_size": 50
+  },
+  {
+    "dev_acc": 0.7740825688073395,
+    "dev_f1": 0.758873929008568,
+    "execution_time": 24.448820114135742,
+    "output": "Accuracy: 675 / 872 = 0.774083;\nPrecision (fraction of predicted positives that are correct): 310 / 373 = 0.831099;\nRecall (fraction of true positives predicted correctly): 310 / 444 = 0.698198;\nF1 (harmonic mean of precision and recall): 0.758874;\n",
+    "lr": 0.01,
+    "num_epochs": 10,
+    "hidden_size": 100
+  },
+  {
+    "dev_acc": 0.7672018348623854,
+    "dev_f1": 0.7860906217070601,
+    "execution_time": 54.88323712348938,
+    "output": "Accuracy: 669 / 872 = 0.767202;\nPrecision (fraction of predicted positives that are correct): 373 / 505 = 0.738614;\nRecall (fraction of true positives predicted correctly): 373 / 444 = 0.840090;\nF1 (harmonic mean of precision and recall): 0.786091;\n",
+    "lr": 0.01,
+    "num_epochs": 10,
+    "hidden_size": 200
+  },
+  {
+    "dev_acc": 0.7752293577981652,
+    "dev_f1": 0.7757437070938216,
+    "execution_time": 45.14849615097046,
+    "output": "Accuracy: 676 / 872 = 0.775229;\nPrecision (fraction of predicted positives that are correct): 339 / 430 = 0.788372;\nRecall (fraction of true positives predicted correctly): 339 / 444 = 0.763514;\nF1 (harmonic mean of precision and recall): 0.775744;\n",
+    "lr": 0.01,
+    "num_epochs": 20,
+    "hidden_size": 50
+  },
+  {
+    "dev_acc": 0.7350917431192661,
+    "dev_f1": 0.7683049147442326,
+    "execution_time": 48.115726709365845,
+    "output": "Accuracy: 641 / 872 = 0.735092;\nPrecision (fraction of predicted positives that are correct): 383 / 553 = 0.692586;\nRecall (fraction of true positives predicted correctly): 383 / 444 = 0.862613;\nF1 (harmonic mean of precision and recall): 0.768305;\n",
+    "lr": 0.01,
+    "num_epochs": 20,
+    "hidden_size": 100
+  },
+  {
+    "dev_acc": 0.7603211009174312,
+    "dev_f1": 0.77502691065662,
+    "execution_time": 110.59499979019165,
+    "output": "Accuracy: 663 / 872 = 0.760321;\nPrecision (fraction of predicted positives that are correct): 360 / 485 = 0.742268;\nRecall (fraction of true positives predicted correctly): 360 / 444 = 0.810811;\nF1 (harmonic mean of precision and recall): 0.775027;\n",
+    "lr": 0.01,
+    "num_epochs": 20,
+    "hidden_size": 200
+  },
+  {
+    "dev_acc": 0.7694954128440367,
+    "dev_f1": 0.7798466593647316,
+    "execution_time": 68.88057398796082,
+    "output": "Accuracy: 671 / 872 = 0.769495;\nPrecision (fraction of predicted positives that are correct): 356 / 469 = 0.759062;\nRecall (fraction of true positives predicted correctly): 356 / 444 = 0.801802;\nF1 (harmonic mean of precision and recall): 0.779847;\n",
+    "lr": 0.01,
+    "num_epochs": 30,
+    "hidden_size": 50
+  },
+  {
+    "dev_acc": 0.7809633027522935,
+    "dev_f1": 0.7907995618838992,
+    "execution_time": 72.98547410964966,
+    "output": "Accuracy: 681 / 872 = 0.780963;\nPrecision (fraction of predicted positives that are correct): 361 / 469 = 0.769723;\nRecall (fraction of true positives predicted correctly): 361 / 444 = 0.813063;\nF1 (harmonic mean of precision and recall): 0.790800;\n",
+    "lr": 0.01,
+    "num_epochs": 30,
+    "hidden_size": 100
+  },
+  {
+    "dev_acc": 0.768348623853211,
+    "dev_f1": 0.7617924528301887,
+    "execution_time": 164.62122917175293,
+    "output": "Accuracy: 670 / 872 = 0.768349;\nPrecision (fraction of predicted positives that are correct): 323 / 404 = 0.799505;\nRecall (fraction of true positives predicted correctly): 323 / 444 = 0.727477;\nF1 (harmonic mean of precision and recall): 0.761792;\n",
+    "lr": 0.01,
+    "num_epochs": 30,
+    "hidden_size": 200
+  },
+  {
+    "dev_acc": 0.7786697247706422,
+    "dev_f1": 0.7862679955703211,
+    "execution_time": 11.25548791885376,
+    "output": "Accuracy: 679 / 872 = 0.778670;\nPrecision (fraction of predicted positives that are correct): 355 / 459 = 0.773420;\nRecall (fraction of true positives predicted correctly): 355 / 444 = 0.799550;\nF1 (harmonic mean of precision and recall): 0.786268;\n",
+    "lr": 0.02,
+    "num_epochs": 5,
+    "hidden_size": 50
+  },
+  {
+    "dev_acc": 0.7809633027522935,
+    "dev_f1": 0.7734282325029657,
+    "execution_time": 12.800080299377441,
+    "output": "Accuracy: 681 / 872 = 0.780963;\nPrecision (fraction of predicted positives that are correct): 326 / 399 = 0.817043;\nRecall (fraction of true positives predicted correctly): 326 / 444 = 0.734234;\nF1 (harmonic mean of precision and recall): 0.773428;\n",
+    "lr": 0.02,
+    "num_epochs": 5,
+    "hidden_size": 100
+  },
+  {
+    "dev_acc": 0.7178899082568807,
+    "dev_f1": 0.7648183556405355,
+    "execution_time": 27.77394199371338,
+    "output": "Accuracy: 626 / 872 = 0.717890;\nPrecision (fraction of predicted positives that are correct): 400 / 602 = 0.664452;\nRecall (fraction of true positives predicted correctly): 400 / 444 = 0.900901;\nF1 (harmonic mean of precision and recall): 0.764818;\n",
+    "lr": 0.02,
+    "num_epochs": 5,
+    "hidden_size": 200
+  },
+  {
+    "dev_acc": 0.7740825688073395,
+    "dev_f1": 0.7789001122334456,
+    "execution_time": 22.047770023345947,
+    "output": "Accuracy: 675 / 872 = 0.774083;\nPrecision (fraction of predicted positives that are correct): 347 / 447 = 0.776286;\nRecall (fraction of true positives predicted correctly): 347 / 444 = 0.781532;\nF1 (harmonic mean of precision and recall): 0.778900;\n",
+    "lr": 0.02,
+    "num_epochs": 10,
+    "hidden_size": 50
+  },
+  {
+    "dev_acc": 0.7557339449541285,
+    "dev_f1": 0.7824310520939733,
+    "execution_time": 24.2748863697052,
+    "output": "Accuracy: 659 / 872 = 0.755734;\nPrecision (fraction of predicted positives that are correct): 383 / 535 = 0.715888;\nRecall (fraction of true positives predicted correctly): 383 / 444 = 0.862613;\nF1 (harmonic mean of precision and recall): 0.782431;\n",
+    "lr": 0.02,
+    "num_epochs": 10,
+    "hidden_size": 100
+  },
+  {
+    "dev_acc": 0.661697247706422,
+    "dev_f1": 0.7450302506482283,
+    "execution_time": 55.72634816169739,
+    "output": "Accuracy: 577 / 872 = 0.661697;\nPrecision (fraction of predicted positives that are correct): 431 / 713 = 0.604488;\nRecall (fraction of true positives predicted correctly): 431 / 444 = 0.970721;\nF1 (harmonic mean of precision and recall): 0.745030;\n",
+    "lr": 0.02,
+    "num_epochs": 10,
+    "hidden_size": 200
+  },
+  {
+    "dev_acc": 0.7786697247706422,
+    "dev_f1": 0.7987486965589156,
+    "execution_time": 43.540529012680054,
+    "output": "Accuracy: 679 / 872 = 0.778670;\nPrecision (fraction of predicted positives that are correct): 383 / 515 = 0.743689;\nRecall (fraction of true positives predicted correctly): 383 / 444 = 0.862613;\nF1 (harmonic mean of precision and recall): 0.798749;\n",
+    "lr": 0.02,
+    "num_epochs": 20,
+    "hidden_size": 50
+  },
+  {
+    "dev_acc": 0.7717889908256881,
+    "dev_f1": 0.7885228480340064,
+    "execution_time": 48.57192802429199,
+    "output": "Accuracy: 673 / 872 = 0.771789;\nPrecision (fraction of predicted positives that are correct): 371 / 497 = 0.746479;\nRecall (fraction of true positives predicted correctly): 371 / 444 = 0.835586;\nF1 (harmonic mean of precision and recall): 0.788523;\n",
+    "lr": 0.02,
+    "num_epochs": 20,
+    "hidden_size": 100
+  },
+  {
+    "dev_acc": 0.7029816513761468,
+    "dev_f1": 0.7647593097184378,
+    "execution_time": 108.90460109710693,
+    "output": "Accuracy: 613 / 872 = 0.702982;\nPrecision (fraction of predicted positives that are correct): 421 / 657 = 0.640791;\nRecall (fraction of true positives predicted correctly): 421 / 444 = 0.948198;\nF1 (harmonic mean of precision and recall): 0.764759;\n",
+    "lr": 0.02,
+    "num_epochs": 20,
+    "hidden_size": 200
+  },
+  {
+    "dev_acc": 0.7775229357798165,
+    "dev_f1": 0.7839643652561247,
+    "execution_time": 64.25126814842224,
+    "output": "Accuracy: 678 / 872 = 0.777523;\nPrecision (fraction of predicted positives that are correct): 352 / 454 = 0.775330;\nRecall (fraction of true positives predicted correctly): 352 / 444 = 0.792793;\nF1 (harmonic mean of precision and recall): 0.783964;\n",
+    "lr": 0.02,
+    "num_epochs": 30,
+    "hidden_size": 50
+  },
+  {
+    "dev_acc": 0.7775229357798165,
+    "dev_f1": 0.7712264150943398,
+    "execution_time": 73.2339699268341,
+    "output": "Accuracy: 678 / 872 = 0.777523;\nPrecision (fraction of predicted positives that are correct): 327 / 404 = 0.809406;\nRecall (fraction of true positives predicted correctly): 327 / 444 = 0.736486;\nF1 (harmonic mean of precision and recall): 0.771226;\n",
+    "lr": 0.02,
+    "num_epochs": 30,
+    "hidden_size": 100
+  },
+  {
+    "dev_acc": 0.7672018348623854,
+    "dev_f1": 0.7892004153686396,
+    "execution_time": 164.47502899169922,
+    "output": "Accuracy: 669 / 872 = 0.767202;\nPrecision (fraction of predicted positives that are correct): 380 / 519 = 0.732177;\nRecall (fraction of true positives predicted correctly): 380 / 444 = 0.855856;\nF1 (harmonic mean of precision and recall): 0.789200;\n",
+    "lr": 0.02,
+    "num_epochs": 30,
+    "hidden_size": 200
+  }
+]
